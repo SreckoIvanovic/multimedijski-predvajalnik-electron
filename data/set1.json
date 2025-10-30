@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Plaza - Relax video",
+    "author": "FERI Media",
+    "category": "Nature",
+    "duration": "00:13",
+    "type": "video",
+    "src": "media/sample1.mp4",
+    "thumbnail": "thumbnails/thumb1.png"
+  },
+  {
+    "id": 2,
+    "title": "Zemlja iz svemira",
+    "author": "ESA / NASA",
+    "category": "Science",
+    "duration": "00:30",
+    "type": "video",
+    "src": "media/sample2.mp4",
+    "thumbnail": "thumbnails/thumb2.png"
+  },
+  {
+    "id": 4,
+    "title": "Ocean Waves",
+    "author": "Srecko",
+    "category": "Nature",
+    "type": "video",
+    "src": "media/sample4.mp4",
+    "duration": "00:10",
+    "thumbnail": "thumbnails/thumb4.png"
+  }
+]
