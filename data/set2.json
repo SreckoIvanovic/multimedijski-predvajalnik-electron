@@ -1,0 +1,32 @@
+[
+  {
+    "id": 3,
+    "title": "Animacija - Vesolje",
+    "author": "Open Source",
+    "category": "Animation",
+    "duration": "00:02",
+    "type": "video",
+    "src": "media/sample3.mp4",
+    "thumbnail": "thumbnails/thumb3.png"
+  },
+  {
+    "id": 1,
+    "title": "Plaza - Relax video",
+    "author": "FERI Media",
+    "category": "Nature",
+    "duration": "00:13",
+    "type": "video",
+    "src": "media/sample1.mp4",
+    "thumbnail": "thumbnails/thumb1.png"
+  },
+  {
+    "id": 5,
+    "title": "Stanovanje",
+    "author": "Open Source",
+    "category": "Architecture",
+    "duration": "00:12",
+    "type": "video",
+    "src": "media/sample5.mp4",
+    "thumbnail": "thumbnails/thumb5.png"
+  }
+]
