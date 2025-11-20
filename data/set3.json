@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2,
+    "title": "Zemlja iz svemira",
+    "author": "ESA / NASA",
+    "category": "Science",
+    "duration": "00:30",
+    "type": "video",
+    "src": "media/sample2.mp4",
+    "thumbnail": "thumbnails/thumb2.png"
+  },
+  {
+    "id": 3,
+    "title": "Animacija - Vesolje",
+    "author": "Open Source",
+    "category": "Animation",
+    "duration": "00:02",
+    "type": "video",
+    "src": "media/sample3.mp4",
+    "thumbnail": "thumbnails/thumb3.png"
+  },
+  {
+    "id": 4,
+    "title": "Ocean Waves",
+    "author": "Srecko",
+    "category": "Nature",
+    "type": "video",
+    "src": "media/sample4.mp4",
+    "duration": "00:10",
+    "thumbnail": "thumbnails/thumb4.png"
+  }
+]
