@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Nastavitve</title>
+
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="
+      default-src 'self';
+      script-src 'self';
+      style-src 'self';
+      connect-src 'none';
+      object-src 'none';
+      frame-ancestors 'none';
+      base-uri 'self';
+      form-action 'none';
+    "
+  />
+
+  <link id="themeStylesheet" rel="stylesheet" href="style-light.css" />
+</head>
+<body>
+  <div class="settings">
+    <h2>Nastavitve</h2>
+    <p>Izberi barvno shemo:</p>
+
+    <div class="radio-row">
+      <label><input type="radio" name="theme" value="light" /> Svetla</label>
+      <label><input type="radio" name="theme" value="dark" /> Temna</label>
+    </div>
+
+    <div class="actions">
+      <button id="btnSave" class="btn">Shrani</button>
+    </div>
+  </div>
+
+  <script src="settings.js"></script>
+</body>
+</html>
